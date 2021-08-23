@@ -10,3 +10,5 @@ This empirical project will strength the proof of the article.
 A deep neural network traning process learn how to improve its model. The winner model will be challenge by a new model. If the new model is taken to be better than the previous, then the new model will lead for next game. This routine will go on until we have two models who are invincible. The two models plays against each other, called self-play, expecting that all the games will result with draws/
 
 A second indications that our models are improved by the time of iterations, is meseaured by validation loss and policy loss. If the loss (error) is improved by each iteration then we Neural Network is learning properly without overfitting. 
+
+![Self-play in connect-4](https://github.com/meyrow/connect-4/issues/1)
