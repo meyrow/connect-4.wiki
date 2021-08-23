@@ -11,4 +11,4 @@ A deep neural network traning process learn how to improve its model. The winner
 
 A second indications that our models are improved by the time of iterations, is meseaured by validation loss and policy loss. If the loss (error) is improved by each iteration then we Neural Network is learning properly without overfitting. 
 
-![Self-play in connect-4](https://github.com/meyrow/connect-4/issues/1)
+![Self-play in connect-4](https://user-images.githubusercontent.com/45011444/130492136-2c25b8ea-7dee-4360-b7fc-a9f16cca370f.png)
